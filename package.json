@@ -1,0 +1,12 @@
+{
+  "name": "powerpilot-save",
+  "displayName": "PowerPilot Save",
+  "version": "1.0.0",
+  "author": "Banti Kumar",
+  "publisher": "local-powerpilot",
+  "repository": "https://github.com/bantikumarsatlokashram/PowerPilot",
+  "engines": { "vscode": "^1.80.0" },
+  "activationEvents": ["onStartupFinished"],
+  "main": "./bridge.js",
+  "extensionKind": ["ui"]
+}
